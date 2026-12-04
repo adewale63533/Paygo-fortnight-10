@@ -23,11 +23,11 @@ export default function GroupsPage() {
   }, [router])
 
   const handleJoinWhatsApp = () => {
-    window.open("https://chat.whatsapp.com/BroEUWxr0X0E9gnTCAzJC7", "_blank")
+    window.open("https://chat.whatsapp.com/KmVEZUFJO6g54hzJlv6tN7?s=cl&p=a&iam=2", "_blank")
   }
 
   const handleJoinTelegram = () => {
-    window.open("https://chat.whatsapp.com/BroEUWxr0X0E9gnTCAzJC7")
+    window.open("https://t.me/+T8r6uEKg0q1jMjRk")
   }
 
   if (!userData) {
